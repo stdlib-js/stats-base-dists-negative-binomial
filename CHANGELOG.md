@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -37,6 +37,10 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`619e10f`](https://github.com/stdlib-js/stdlib/commit/619e10f86813acacefc5467d10e3c6be2bb8d521) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`6e85ea9`](https://github.com/stdlib-js/stdlib/commit/6e85ea9c05a23999cdb30fd70532f04a633edf26) - **docs:** fix README equations in `stats/base/dists/negative-binomial` [(#16226)](https://github.com/stdlib-js/stdlib/pull/16226) _(by Prashant Kumar Yadav, Philipp Burckhardt, Claude Opus 5.5)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`9222a42`](https://github.com/stdlib-js/stdlib/commit/9222a42e1a799237379573c2a3a604159a56abe4) - **test:** migrate `stats/base/dists/negative-binomial/variance` to ULP-based assertions [(#15954)](https://github.com/stdlib-js/stdlib/pull/15954) _(by Athan Reines)_
 -   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
@@ -72,12 +76,14 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 8 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Claude Opus 5.5
 -   Karan Anand
 -   Nirmal Jyoti Biswas
 -   Philipp Burckhardt
+-   Prashant Kumar Yadav
 -   Shubham
 -   Vishal Gaikwad
 
